@@ -1,3 +1,5 @@
 Welcome to the 2016fallcp_hw wiki!
 
-shareX，W3
+w3，shareX
+
+2016fallcp 計算機程式課程 blog: http://chiamingyen.github.io/kmolab/blog/tag/2016fallcp.html
