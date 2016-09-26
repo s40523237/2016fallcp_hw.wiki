@@ -1,8 +1,8 @@
 Welcome to the 2016fallcp_hw wiki!
 
-9/26w3
+9/26，w3
 
-shareX
+shareX:https://getsharex.com/
 
 2016fallcp 計算機程式課程 blog: http://chiamingyen.github.io/kmolab/blog/tag/2016fallcp.html
 
