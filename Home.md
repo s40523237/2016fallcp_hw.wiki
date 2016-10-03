@@ -38,7 +38,7 @@ shareX:https://getsharex.com/
 
 網擄加速呦:設定 → 顯示進階設定... → 網路，變更proxy設定 → Lan設定 → Proxy下面全打勾 → 位址:proxy.mde.tw連接阜:3128
 
-突然發現原來http://www.driveplayer.com/這個跟github也有關。
+突然發現原來http://www.driveplayer.com/    這個跟github也有關。
 
 如果要回憶過去課程就回去看影片ㄅ!
 
