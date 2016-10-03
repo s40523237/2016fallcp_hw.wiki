@@ -14,6 +14,8 @@ w1，w2
 
  利用 Brython-Server 架構 (主機), 執行 https://github.com/mdecourse/2016fallcp/blob/master/Python3Programs.txt
 
+上課進度影片:http://chiamingyen.github.io/kmolab/blog/ji-suan-ji-cheng-shi-er.html
+
 9/26，w3
 
 shareX:https://getsharex.com/
