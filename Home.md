@@ -58,7 +58,7 @@ shareX教學:http://manhua.lol/topic/11/sharex%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%
 
 vimeo:https://vimeo.com/   用信箱登入
 
-~~~~~~~~~~~我是分隔線~~~~~~~~~~~~~~~~~~
+————————我是分隔線————————
 
 在網路上建立自己的信譽。
 
