@@ -24,7 +24,7 @@ w1，w2
 
 上課進度影片:http://chiamingyen.github.io/kmolab/blog/ji-suan-ji-cheng-shi-er.html
 
-9/26，w3
+9/26，w4
 
 這禮拜忘記打不記得ㄌ!>W<
 
@@ -36,7 +36,7 @@ shareX:https://getsharex.com/
 
 程式:https://github.com/mdecourse/2016fallcp/blob/master/Python3Programs.txt
 
-10/3，w4
+10/3，w5
 
 騎車別違規，在虎尾容易被抓呦。尾牙快到警察求業績。
 
