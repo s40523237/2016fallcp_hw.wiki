@@ -47,6 +47,7 @@ shareX:https://getsharex.com/
 
 
 突然發現原來http://www.driveplayer.com/    這個跟github也有關。
+           →https://github.com/googledrive/drive-music-player#readme
 
 如果要回憶過去課程就回去看影片ㄅ!
 
