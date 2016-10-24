@@ -70,3 +70,10 @@ vimeo:https://vimeo.com/   用信箱登入
           →自己能做到在發聲，別只會抱怨!!!!實力至上!
 
 §設計者必須體貼使用者!!身為設計工程師的信條。
+
+10/24
+
+https://github.com/mdecourse/2016fallcpb
+
+scite
+
