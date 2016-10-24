@@ -77,3 +77,5 @@ https://github.com/mdecourse/2016fallcpb
 
 scite
 
+變數開頭:英文或底線
+
