@@ -81,6 +81,7 @@ scite
 
 頭尾三個單引號，中間變註解
 
+'''
 <div id="container3"></div>
 
 <script type="text/python3">
@@ -112,9 +113,11 @@ for i in not_in_group:
     container3 <= "第"+str(n)+"位: "+ str(i)
     n = n + 1
     container3 <= html.BR()
+'''
 
 今日程式
 
+'''
 data3 = open("w6_group.txt").read()
 '''
 data3 = open("w6_list.txt").read()
@@ -136,3 +139,4 @@ print(result_g)
 '''
 registered = data.splitlines()[:-1]
 '''
+
