@@ -81,6 +81,8 @@ scite
 
 頭尾三個單引號，中間變註解
 
+程式有放但是顯示不出來。
+
 <div id="container3"></div>
 
 <script type="text/python3">
