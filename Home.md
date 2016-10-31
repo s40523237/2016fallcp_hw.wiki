@@ -139,3 +139,5 @@ print(result_g)
 registered = data.splitlines()[:-1]
 '''
 
+程式有放但是顯示不出來。而且這幾次電腦都出問題。
+
