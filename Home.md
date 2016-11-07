@@ -105,7 +105,7 @@ git submodule foreach "(git checkout gh-pages; git pull)&"
 
 Fork mdecourse
 
-創建屬於自己的網站 s40523210.github.io
+創建屬於自己的網站 s40523237.github.io
 
 在http://8888.kmol.info 學習如何使用程式分組
 
@@ -143,3 +143,4 @@ n = 1 for i in not_in_group: container3 <= "第"+str(n)+"位: "+ str(i) n = n + 
 
 各協同者的改版資料, 可以清楚展示. 各協同者可以在近端與遠端的整合運用下, 取得各版本的內容. 加上子模組的使用, 可以對子模組定版次, 符合機械設計產品開發應用. 儘早拋棄整個目錄複製備份, 以及多人共享無法明確辨別改版作者與附加內容的協同方式.
 
+有copy10號的
