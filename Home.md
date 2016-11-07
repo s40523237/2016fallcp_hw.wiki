@@ -55,6 +55,20 @@ shareX:https://getsharex.com/
 
 shareX教學:http://manhua.lol/topic/11/sharex%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B
 
+ShareX錄製視頻
+
+path 影音存檔目錄(位置)
+
+recording options 影音設備選定
+
+shift+Print Scr 開始錄製/停止錄製
+
+Zoomlt內建工具 (縮放螢幕、書寫版面)
+
+C:\mde\ana2016fal\data\apps
+
+Vimeo上傳視頻 (虎尾科大機械設計工程)
+
 我習慣的下載地點:http://www.azofreeware.com/2014/08/sharex-portable.html
 
 vimeo:https://vimeo.com/   用信箱登入
